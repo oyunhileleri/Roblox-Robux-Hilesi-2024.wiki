@@ -1,4 +1,4 @@
-Welcome to the Roblox-Robux-Hilesi-2024 wiki!
+Tüm Hile Linkleri
 
 https://hilemod.com/roblox-robux-hilesi/index.htm
 https://hilemod.com/pk-xd-elmas-hilesi/index.htm
